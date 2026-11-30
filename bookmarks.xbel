@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :4484: for Floccus bookmark sync browser extension -->
+<!--- highestId :4485: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Anime/Manga</title>
@@ -1297,6 +1297,9 @@
   </bookmark>
   <bookmark href="https://m.youtube.com/user/RetroCommercialCom/videos" id="805">
     <title>RetroCommercial.com - YouTube</title>
+  </bookmark>
+  <bookmark href="https://www.youtube.com/@RetroDakota/videos" id="4485">
+    <title>RetroDakota - YouTube</title>
   </bookmark>
   <bookmark href="https://www.youtube.com/@RetroLandfill/videos" id="806">
     <title>RetroLandfill commercials - YouTube</title>
