@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :4485: for Floccus bookmark sync browser extension -->
+<!--- highestId :4489: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Anime/Manga</title>
@@ -10510,6 +10510,18 @@
   </bookmark>
   <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/WildWestTropes" id="4484">
     <title>Wild West Tropes - TV Tropes</title>
+  </bookmark>
+  <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/WaxingLyrical" id="4486">
+    <title>Waxing Lyrical - TV Tropes</title>
+  </bookmark>
+  <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/HobsonsChoice" id="4487">
+    <title>Hobson&apos;s Choice - TV Tropes</title>
+  </bookmark>
+  <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/WhatDoYouMeanItsNotAnIndex" id="4488">
+    <title>What Do You Mean, It&apos;s Not an Index? - TV Tropes</title>
+  </bookmark>
+  <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/Ukefication" id="4489">
+    <title>Ukefication - TV Tropes</title>
   </bookmark>
 </folder>
 <folder id="3336">
