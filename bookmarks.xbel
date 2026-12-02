@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :4489: for Floccus bookmark sync browser extension -->
+<!--- highestId :4491: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Anime/Manga</title>
@@ -7256,6 +7256,9 @@
   <bookmark href="https://retroware.com/" id="4483">
     <title>Retroware</title>
   </bookmark>
+  <bookmark href="https://petelier.com/" id="4490">
+    <title>Petelier - Delivering Happiness to Pets</title>
+  </bookmark>
 </folder>
 <folder id="2347">
   <title>TV Tropes</title>
@@ -10522,6 +10525,9 @@
   </bookmark>
   <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/Ukefication" id="4489">
     <title>Ukefication - TV Tropes</title>
+  </bookmark>
+  <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/MisattributedSong" id="4491">
+    <title>Misattributed Song - TV Tropes</title>
   </bookmark>
 </folder>
 <folder id="3336">
