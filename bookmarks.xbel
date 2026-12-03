@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :4491: for Floccus bookmark sync browser extension -->
+<!--- highestId :4494: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Anime/Manga</title>
@@ -7259,6 +7259,9 @@
   <bookmark href="https://petelier.com/" id="4490">
     <title>Petelier - Delivering Happiness to Pets</title>
   </bookmark>
+  <bookmark href="https://stylophone.com/" id="4492">
+    <title>Dubreq Stylophone - The original pocket synthesizer | home</title>
+  </bookmark>
 </folder>
 <folder id="2347">
   <title>TV Tropes</title>
@@ -10528,6 +10531,12 @@
   </bookmark>
   <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/MisattributedSong" id="4491">
     <title>Misattributed Song - TV Tropes</title>
+  </bookmark>
+  <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/BeyondTheImpossible" id="4493">
+    <title>Beyond the Impossible - TV Tropes</title>
+  </bookmark>
+  <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/CloserToEarth" id="4494">
+    <title>Closer to Earth - TV Tropes</title>
   </bookmark>
 </folder>
 <folder id="3336">
