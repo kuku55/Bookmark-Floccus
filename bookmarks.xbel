@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :4495: for Floccus bookmark sync browser extension -->
+<!--- highestId :4496: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Anime/Manga</title>
@@ -2530,6 +2530,9 @@
   </bookmark>
   <bookmark href="https://nyaa.si/user/Yurasuka" id="856">
     <title>Yurasuka :: Nyaa</title>
+  </bookmark>
+  <bookmark href="https://archive.org/details/@beautyfrogfan2003" id="4496">
+    <title>@beautyfrogfan2003</title>
   </bookmark>
 </folder>
 <folder id="5">
