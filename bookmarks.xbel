@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :4497: for Floccus bookmark sync browser extension -->
+<!--- highestId :4498: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Anime/Manga</title>
@@ -2536,6 +2536,9 @@
   </bookmark>
   <bookmark href="https://archive.org/details/@alex_parkes_2002" id="4497">
     <title>@alex_parkes_2002</title>
+  </bookmark>
+  <bookmark href="https://archive.org/details/@video_home_system" id="4498">
+    <title>@video_home_system</title>
   </bookmark>
 </folder>
 <folder id="5">
