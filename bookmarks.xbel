@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :4494: for Floccus bookmark sync browser extension -->
+<!--- highestId :4495: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Anime/Manga</title>
@@ -2161,6 +2161,9 @@
   </bookmark>
   <bookmark href="https://archive.org/search?query=creator%3A%22AlvRo%22" id="617">
     <title>Internet Archive: Digital Library of Free &amp; Borrowable Books, Movies, Music &amp; Wayback Machine AlvRo</title>
+  </bookmark>
+  <bookmark href="https://archive.org/details/@robert_sfullvhssandmore?sort=title&amp;and%5B%5D=subject%3A%22VHSRip%22" id="4495">
+    <title>@robert_sfull</title>
   </bookmark>
   <bookmark href="https://ia801005.us.archive.org/view_archive.php?archive=/13/items/The_Complete_ScummVM_Collection_v2/The_Complete_ScummVM%20Collection%20v2.0.zip" id="618">
     <title>Internet Archive: View Archive</title>
