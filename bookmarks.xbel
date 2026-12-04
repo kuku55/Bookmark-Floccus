@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :4499: for Floccus bookmark sync browser extension -->
+<!--- highestId :4502: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Anime/Manga</title>
@@ -10552,6 +10552,15 @@
   </bookmark>
   <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/YouWouldntLikeMeWhenImAngry" id="3335">
     <title>You Wouldn&apos;t Like Me When I&apos;m Angry! - TV Tropes</title>
+  </bookmark>
+  <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/AudioDiegesis" id="4500">
+    <title>Audio Diegesis - TV Tropes</title>
+  </bookmark>
+  <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/JapaneseAnimationTropes" id="4501">
+    <title>Japanese Animation Tropes - TV Tropes</title>
+  </bookmark>
+  <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/JapaneseVisualArtsTropes" id="4502">
+    <title>Japanese Visual Arts Tropes - TV Tropes</title>
   </bookmark>
 </folder>
 <folder id="3336">
