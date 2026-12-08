@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :4505: for Floccus bookmark sync browser extension -->
+<!--- highestId :4507: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Anime/Manga</title>
@@ -8543,6 +8543,9 @@
   <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/JustForFun/IReadThatAs" id="2725">
     <title>I Read That As / Just For Fun - TV Tropes</title>
   </bookmark>
+  <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/ISurrenderSuckers" id="4506">
+    <title>I Surrender, Suckers! - TV Tropes</title>
+  </bookmark>
   <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/IdiotProgrammingIndex" id="2726">
     <title>Idiot Programming Index - TV Tropes</title>
   </bookmark>
@@ -9577,6 +9580,9 @@
   </bookmark>
   <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/Sequel" id="3035">
     <title>Sequel - TV Tropes</title>
+  </bookmark>
+  <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/SequelEpisode" id="4507">
+    <title>Sequel Episode - TV Tropes</title>
   </bookmark>
   <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/SequelGap" id="3036">
     <title>Sequel Gap - TV Tropes</title>
