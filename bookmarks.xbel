@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :4514: for Floccus bookmark sync browser extension -->
+<!--- highestId :4515: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Anime/Manga</title>
@@ -6056,9 +6056,6 @@
   <bookmark href="https://discord.com/channels/@me" id="1963">
     <title>Discord</title>
   </bookmark>
-  <bookmark href="https://discord.com/channels/981539676550750228/1547165584314073108" id="4364">
-    <title>Discord | #jpop-downloads | JMAX - Japan Music &amp; Anime indeX</title>
-  </bookmark>
   <bookmark href="https://mullvad.net/en/help/dns-over-https-and-dns-over-tls" id="1965">
     <title>DNS over HTTPS and DNS over TLS</title>
   </bookmark>
@@ -6427,6 +6424,9 @@
   </bookmark>
   <bookmark href="https://github.com/ungoogled-software/ungoogled-chromium-windows" id="4461">
     <title>ungoogled-software/ungoogled-chromium-windows: Windows packaging for ungoogled-chromium</title>
+  </bookmark>
+  <bookmark href="https://discord.com/channels/981539676550750228/1579858898372796467" id="4515">
+    <title>(210) Discord | #jpop-downloads | JMAX - Japan Music &amp; Anime indeX</title>
   </bookmark>
 </folder>
 <folder id="2084">
