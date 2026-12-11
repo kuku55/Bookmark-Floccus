@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :4512: for Floccus bookmark sync browser extension -->
+<!--- highestId :4513: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Anime/Manga</title>
@@ -5020,6 +5020,9 @@
   </bookmark>
   <bookmark href="http://cheater.seesaa.net/category/9478192-1.html" id="1622">
     <title>東方改造: Nice cheat.</title>
+  </bookmark>
+  <bookmark href="https://github.com/XSauroxPlayer/BattlePets-Revived" id="4513">
+    <title>XSauroxPlayer/BattlePets-Revived: BattlePets (1999, Thom Robertson / Aggressive Game Designs) on Windows 10/11: own ddraw.dll, any resolution, no installation</title>
   </bookmark>
 </folder>
 <folder id="1623">
