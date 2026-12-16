@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :4520: for Floccus bookmark sync browser extension -->
+<!--- highestId :4521: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Anime/Manga</title>
@@ -2000,7 +2000,7 @@
   <bookmark href="https://dodi-repacks.site/" id="459">
     <title>DODI Repacks</title>
   </bookmark>
-  <bookmark href="https://www.1337xxx.to/user/0xDarck/" id="460">
+  <bookmark href="https://1337x.to//user/0xDarck/" id="4521">
     <title>Download 0xDarck&apos;s Torrents</title>
   </bookmark>
   <bookmark href="https://www.1337xxx.to/user/bone111/" id="461">
@@ -2040,6 +2040,9 @@
     <title>Download QxR&apos;s Torrents</title>
   </bookmark>
   <bookmark href="https://www.1337xx.to/sort-category-search/repack/Games/time/desc/1/" id="4499">
+    <title>Download repack Torrents | 1337x</title>
+  </bookmark>
+  <bookmark href="https://www.1337xx.to/sort-search/repack/time/desc/1/" id="4516">
     <title>Download repack Torrents | 1337x</title>
   </bookmark>
   <bookmark href="https://www.1337xxx.to/user/s7on3r/" id="515">
@@ -2557,9 +2560,6 @@
   </bookmark>
   <bookmark href="https://nyaa.si/user/Yurasuka" id="856">
     <title>Yurasuka :: Nyaa</title>
-  </bookmark>
-  <bookmark href="https://www.1337xx.to/sort-search/repack/time/desc/1/" id="4516">
-    <title>Download repack Torrents | 1337x</title>
   </bookmark>
   <bookmark href="https://1337x.to/sort-category-search/repack/Games/time/desc/1/" id="4520">
     <title>Download repack Torrents | 1337x</title>
