@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :4528: for Floccus bookmark sync browser extension -->
+<!--- highestId :4529: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Anime/Manga</title>
@@ -1910,7 +1910,7 @@
   <bookmark href="https://www9.123moviesto.to/" id="345">
     <title>123Movies - Watch Movies Online for Free on 123Movies</title>
   </bookmark>
-  <bookmark href="https://www.1377x.to/" id="346">
+  <bookmark href="https://1337x.to/" id="4529">
     <title>1377x | Download torrents | 1337x.to | 1377x.to</title>
   </bookmark>
   <bookmark href="https://archive.org/download/3ds-cia-eshop" id="347">
