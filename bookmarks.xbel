@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :4532: for Floccus bookmark sync browser extension -->
+<!--- highestId :4533: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Anime/Manga</title>
@@ -1681,6 +1681,9 @@
   </bookmark>
   <bookmark href="https://www.youtube.com/@gsmediastuff/videos" id="4530">
     <title>G&apos;s Media Garage commercials - YouTube</title>
+  </bookmark>
+  <bookmark href="https://www.youtube.com/@alexdurante3050/videos" id="4533">
+    <title>Alex Durante commercials - YouTube</title>
   </bookmark>
 </folder>
 <folder id="4">
