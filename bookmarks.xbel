@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :4533: for Floccus bookmark sync browser extension -->
+<!--- highestId :4534: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Anime/Manga</title>
@@ -2558,6 +2558,9 @@
   <bookmark href="https://nyaa.si/user/Yurasuka" id="856">
     <title>Yurasuka :: Nyaa</title>
   </bookmark>
+  <bookmark href="https://www.myabandonware.com/browse/recent/windows/?pl%5B0%5D=win&amp;lg%5B0%5D=EN&amp;nsld=1" id="4534">
+    <title>New Windows Abandonware Games Published - My Abandonware</title>
+  </bookmark>
 </folder>
 <folder id="5">
   <title>Edu</title>
@@ -4106,9 +4109,6 @@
   <bookmark href="https://github.com/MustaphaTR" id="1331">
     <title>MustaphaTR (Mustafa Alperen Seki) · GitHub</title>
   </bookmark>
-  <bookmark href="https://www.myabandonware.com/" id="1332">
-    <title>My Abandonware - Download Old Video Games</title>
-  </bookmark>
   <bookmark href="https://www.mediafire.com/folder/19bes3vk944m3/gp2_%2B_Mine_Power_-_ECLISE" id="1333">
     <title>My Files</title>
   </bookmark>
@@ -4138,9 +4138,6 @@
   </bookmark>
   <bookmark href="http://www.netstormhq.net/" id="1342">
     <title>NetstormHQ</title>
-  </bookmark>
-  <bookmark href="https://www.myabandonware.com/browse/recent/windows/" id="1343">
-    <title>New Windows abandonware games published - My Abandonware</title>
   </bookmark>
   <bookmark href="https://www.newgrounds.com/" id="1344">
     <title>Newgrounds.com - Everything, by Everyone</title>
