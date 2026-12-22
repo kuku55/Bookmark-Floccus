@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :4537: for Floccus bookmark sync browser extension -->
+<!--- highestId :4538: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Anime/Manga</title>
@@ -9529,6 +9529,9 @@
   </bookmark>
   <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/RiddleForTheAges" id="4313">
     <title>Riddle for the Ages - TV Tropes</title>
+  </bookmark>
+  <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/RightForTheWrongReasons" id="4538">
+    <title>Right for the Wrong Reasons - TV Tropes</title>
   </bookmark>
   <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/RoguesGalleryTransplant" id="3009">
     <title>Rogues&apos; Gallery Transplant - TV Tropes</title>
