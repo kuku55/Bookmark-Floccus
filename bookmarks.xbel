@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :4538: for Floccus bookmark sync browser extension -->
+<!--- highestId :4539: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Anime/Manga</title>
@@ -7294,6 +7294,9 @@
   </bookmark>
   <bookmark href="https://hololive.hololivepro.com/music" id="2346">
     <title>音楽 | hololive（ホロライブ）公式サイト</title>
+  </bookmark>
+  <bookmark href="https://www.fractal-design.com/" id="4539">
+    <title>Fractal Design Gaming &amp; PC Hardware | Fractal Design</title>
   </bookmark>
 </folder>
 <folder id="2347">
