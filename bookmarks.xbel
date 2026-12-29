@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :4540: for Floccus bookmark sync browser extension -->
+<!--- highestId :4541: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Anime/Manga</title>
@@ -8860,6 +8860,9 @@
   </bookmark>
   <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/LogicalFallacies" id="2807">
     <title>Logical Fallacies - TV Tropes</title>
+  </bookmark>
+  <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/LogoJoke" id="4541">
+    <title>Logo Joke - TV Tropes</title>
   </bookmark>
   <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/LoopholeAbuse" id="2808">
     <title>Loophole Abuse - TV Tropes</title>
