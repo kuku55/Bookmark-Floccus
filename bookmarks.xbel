@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :4541: for Floccus bookmark sync browser extension -->
+<!--- highestId :4543: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Anime/Manga</title>
@@ -7790,6 +7790,9 @@
   <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/ChekhovsGun" id="2497">
     <title>Chekhov&apos;s Gun - TV Tropes</title>
   </bookmark>
+  <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/ChekhovsGunman" id="4542">
+    <title>Chekhov&apos;s Gunman - TV Tropes</title>
+  </bookmark>
   <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/ChewingTheScenery" id="2498">
     <title>Chewing the Scenery - TV Tropes</title>
   </bookmark>
@@ -9118,6 +9121,9 @@
   </bookmark>
   <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/NoBudget" id="4407">
     <title>No Budget - TV Tropes</title>
+  </bookmark>
+  <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/NoExportForYou" id="4543">
+    <title>No Export for You - TV Tropes</title>
   </bookmark>
   <bookmark href="https://tvtropes.org/pmwiki/pmwiki.php/Main/NoFourthWall" id="2882">
     <title>No Fourth Wall - TV Tropes</title>
